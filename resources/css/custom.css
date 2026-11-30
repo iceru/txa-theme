@@ -354,6 +354,7 @@ body.single-post .entry-content :where(li) {
   :where(input[type="submit"], button[type="submit"], .gform_button) {
     background-color: var(--color-brand) !important;
     color: #fff !important;
+    padding: 0.875rem 1.5rem !important;
   }
 
   :where(input[type="submit"]:hover, button[type="submit"]:hover, .gform_button:hover) {
