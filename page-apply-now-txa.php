@@ -132,7 +132,7 @@ $providers = [
                     <p class="text-xs font-bold uppercase tracking-wide text-brand">Secure application</p>
                     <h2 id="txa-application-form-heading" class="mt-2 [font-family:'Hanken_Grotesk',sans-serif] text-2xl font-bold leading-tight text-[#151c27] sm:text-3xl"><?php echo esc_html(txa_f('apply_form_heading', 'Application Form')); ?></h2>
                     <p class="mt-3 max-w-2xl text-sm leading-6 text-mid-gray">Complete the details below to begin your connection with Tourism Exchange Australia.</p>
-                    <div class="txa-contact-form mt-7 [&_input]:min-h-11 [&_input]:w-full [&_select]:min-h-11 [&_select]:w-full [&_textarea]:w-full sm:mt-9">
+                    <div class="txa-contact-form txa-distributor-application-form mt-7 [&_input]:min-h-11 [&_input]:w-full [&_select]:min-h-11 [&_select]:w-full [&_textarea]:w-full sm:mt-9">
                         <?php echo txa_gravity_form_markup(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
                     </div>
                 </section>
